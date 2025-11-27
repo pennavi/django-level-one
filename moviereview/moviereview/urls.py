@@ -20,5 +20,5 @@ from review.views import basic
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('basic/',basic)
+    path('basic/',basic),
 ]
