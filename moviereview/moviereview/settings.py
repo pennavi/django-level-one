@@ -25,8 +25,12 @@ SECRET_KEY = 'django-insecure-z8p+#-7apdxz_hf@39e!=xb2keq7jb$-628svo$cq-31ilbp0s
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['django-level-one-ftch.onrender.com']
+ALLOWED_HOSTS = ['django-level-one-ftch.onrender.com',
+    '.onrender.com',
+    '127.0.0.1',
+    'localhost'
 
+]
 
 # Application definition
 
